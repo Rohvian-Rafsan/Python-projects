@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HIDRA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #050505, #0f172a);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 40px;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+        }
+
+        .logo svg {
+            width: 42px;
+            height: 42px;
+        }
+
+        .logo-text {
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #38bdf8;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #e5e7eb;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #38bdf8, #22d3ee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #cbd5f5;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <!-- HIDRA SVG LOGO -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#38bdf8" />
+                        <stop offset="100%" stop-color="#22d3ee" />
+                    </linearGradient>
+                </defs>
+                <polygon points="50,5 95,30 95,70 50,95 5,70 5,30" fill="url(#grad)" />
+                <text x="50%" y="58%" text-anchor="middle" fill="#020617" font-size="40" font-weight="bold">H</text>
+            </svg>
+
+            <span class="logo-text">HIDRA</span>
+        </div>
+
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Writings">Writings</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+            <h1>Welcome to HIDRA</h1>
+            <p>
+                HIDRA helps students to find proper composition,paragraph,
+                essays,and educational writings easily and clearly.
+            </p>
+        </div>
+    </section>
+    <section id="Writings" style="padding: 60px 20px; max-width: 900px; margin: auto;">
+        <h2 style="color:#38bdf8; margin-bottom:15px;">
+             The Importance of Reading Books
+        </h2>
+        <p style="color:#1745dd; line-height:1.8;">
+            Reading books is a good habit that helps us gain knowledge and improve our imagination.
+            Books introduce us to new ideas, cultures, and experiences. By reading regularly, students
+            can improve their vocabulary and writing skills. Reading also helps us relax and reduce
+            stress after a busy day. It teaches us moral values and helps us become better human beings.
+            Therefore, every student should develop the habit of reading books regularly.
+        </p>
+    </section>
+    <section id="Writings" style="padding: 60px 20px; max-width: 900px; margin:auto;">
+    <h2 style="color:#38bdf8; margin-bottom:15px;">
+        National Flag
+    </h2>
+    <p style="color:#1745dd; line-height:1.8;">
+        Our national flag is one of the most important symbols of our country. 
+        It represents our pride, freedom, and unity as a nation. 
+        The colors and design of the flag have special meanings. 
+        The top color represents courage and sacrifice, the middle stands for peace and harmony, 
+        and the bottom symbolizes prosperity and growth. 
+        Every citizen should respect the flag and never let it touch the ground. 
+        It reminds us of the struggles of our ancestors who fought for our independence 
+        and encourages us to work for the betterment of our nation. 
+        Displaying the flag on national holidays and during official events shows our love and loyalty 
+        towards our country. Learning about our national flag helps students understand the values 
+        of patriotism, unity, and responsibility.
+    </p>
+</div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 HIDRA. All rights reserved.
+    </footer>
+<a href="address.html">Visit My Address</a>
+</body>
+
+</html>
